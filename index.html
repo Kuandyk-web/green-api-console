@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GREEN-API Console</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="app">
+    <section class="panel">
+      <h1>GREEN-API Console</h1>
+      <p>Тестовое задание: getSettings, getStateInstance, sendMessage, sendFileByUrl</p>
+     
+      <div id="statusBox">Status: Unknown</div>
+
+      <label>idInstance</label>
+      <input id="idInstance" placeholder="Введите idInstance" />
+
+      <label>ApiTokenInstance</label>
+      <input id="apiTokenInstance" placeholder="Введите ApiTokenInstance" type="password" />
+
+      <button onclick="getSettings()">Получить настройки</button>
+      <button onclick="getStateInstance()">Статус инстанса</button>
+
+      <hr />
+
+      <label>Номер телефона</label>
+      <input id="phone" placeholder="77001234567" />
+
+      <label>Сообщение</label>
+      <textarea id="message" placeholder="Введите сообщение"></textarea>
+
+      <button onclick="sendMessage()">Отправить сообщение</button>
+
+      <hr />
+
+      <label>URL файла</label>
+      <input id="fileUrl" value="https://green-api.com/docs/media/green-api-logo.png" />
+
+      <label>Имя файла</label>
+      <input id="fileName" value="green-api-logo.png" />
+
+      <button onclick="sendFileByUrl()">Отправить файл</button>
+    </section>
+
+    <section class="response">
+      <h2>Ответ API</h2>
+      <pre id="responseField" readonly>Здесь будет ответ метода...</pre>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
